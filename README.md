@@ -14,21 +14,21 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-👋 Salut, moi c'est lsxand !
+# 👋 Salut, moi c'est lsxand !
 
-💻 Développeur Full Stack, avec une préférence pour le Back-End, j'aime comprendre comment les choses fonctionnent et trouver des solutions à des problèmes techniques.
+Développeur Full Stack, avec une préférence pour le Back-End, j'aime comprendre comment les choses fonctionnent et trouver des solutions à des problèmes techniques.
 
 Je prends plaisir à concevoir des applications, expérimenter de nouvelles technologies et transformer des idées en projets concrets.
 
-🚀 Ce qui m'intéresse
+## 🚀 Ce qui m'intéresse
 
-Backend Development – Concevoir des API, travailler sur la logique métier et construire des applications robustes.
+**Backend Development** – Concevoir des API, travailler sur la logique métier et construire des applications robustes.
 
-DevOps – Automatisation, Docker, CI/CD et déploiement d'applications.
+**DevOps** – **Automatisation**, **Docker**, CI/CD et déploiement d'applications.
 
-Artificial Intelligence – Découvrir les LLM, créer des agents IA et expérimenter leur orchestration.
+**Artificial Intelligence** – Découvrir les LLM, créer des agents IA et expérimenter leur orchestration.
 
-Software Engineering – Architecture logicielle, bonnes pratiques et amélioration continue.
+**Software Engineering** – Architecture logicielle, bonnes pratiques et amélioration continue.
 
 🔭 Ce sur quoi j'aime travailler
 
@@ -38,6 +38,6 @@ En ce moment, je m'intéresse particulièrement à l'intersection entre dévelop
 
 🌱 Toujours en apprentissage
 
-Je considère chaque projet comme une occasion d'apprendre quelque chose de nouveau.
+Je considère chaque projet comme une occasion d'*apprendre* quelque chose de nouveau.
 
-Mon objectif : devenir un développeur capable de concevoir, développer, déployer et orchestrer des applications modernes.
+Mon objectif : devenir un développeur capable de *concevoir, développer, déployer et orchestrer* des applications modernes.
