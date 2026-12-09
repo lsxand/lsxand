@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **lsxand/lsxand** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -30,13 +28,13 @@ Je prends plaisir à concevoir des applications, expérimenter de nouvelles tech
 
 **Software Engineering** – Architecture logicielle, bonnes pratiques et amélioration continue.
 
-🔭 Ce sur quoi j'aime travailler
+## 🔭 Ce sur quoi j'aime travailler
 
 J'aime particulièrement les projets qui me permettent de sortir de ma zone de confort, d'apprendre de nouvelles choses et d'explorer des problématiques techniques.
 
 En ce moment, je m'intéresse particulièrement à l'intersection entre développement logiciel, DevOps et intelligence artificielle.
 
-🌱 Toujours en apprentissage
+## 🌱 Toujours en apprentissage
 
 Je considère chaque projet comme une occasion d'*apprendre* quelque chose de nouveau.
 
